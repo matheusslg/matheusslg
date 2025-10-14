@@ -74,7 +74,8 @@ const matheusStack = {
 - 2018–2019: Front-End Developer @ Usabit
 - 2019–2020: Full-Stack Developer @ Cavallini Imóveis
 - 2020–2022: Head of Front-End @ Pingback.com
-- 2022–Now: Senior Engineer @ FullStack Labs
+- 2022–2024: Senior Engineer @ FullStack Labs
+- 2025–Now: Technical Lead @ Gnarlysoft
     - Project: SXRX (Healthtech SaaS)
 ```
 
