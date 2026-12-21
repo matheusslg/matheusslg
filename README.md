@@ -11,6 +11,8 @@
 
 <p align="center">
   <img alt="Pull requests merged in the last 30 days" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgist.githubusercontent.com%2Fmatheusslg%2Ffb11f6f48dc45693e8804011fb6650e8%2Fraw%2Fprs.json&query=%24.count&label=PRs%20merged%20(last%2030%20days)&color=2ea44f&style=for-the-badge&cacheSeconds=3600">
+  <img alt="Commits paired with AI in the last 30 days" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgist.githubusercontent.com%2Fmatheusslg%2Ffb11f6f48dc45693e8804011fb6650e8%2Fraw%2Fprs.json&query=%24.ai_commits&label=AI-paired%20commits%20(last%2030%20days)&color=8250df&style=for-the-badge&cacheSeconds=3600">
+  <img alt="Pull requests reviewed for others in the last 30 days" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgist.githubusercontent.com%2Fmatheusslg%2Ffb11f6f48dc45693e8804011fb6650e8%2Fraw%2Fprs.json&query=%24.reviews&label=PRs%20reviewed%20(last%2030%20days)&color=0969da&style=for-the-badge&cacheSeconds=3600">
 </p>
 
 ---
