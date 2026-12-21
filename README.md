@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Pull requests merged in the last 30 days: 1,437" src="https://img.shields.io/badge/PRs%20merged%20(last%2030%20days)-1%2C437-2ea44f?style=for-the-badge">
+  <img alt="Pull requests merged in the last 30 days" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgist.githubusercontent.com%2Fmatheusslg%2Ffb11f6f48dc45693e8804011fb6650e8%2Fraw%2Fprs.json&query=%24.count&label=PRs%20merged%20(last%2030%20days)&color=2ea44f&style=for-the-badge&cacheSeconds=3600">
 </p>
 
 ---
@@ -22,10 +22,9 @@ const now = {
   role: "Technical Lead @ Gnarlysoft",
   building: [
     "A HIPAA-compliant post-op recovery platform for surgeons and patients",
-    "AI agent workflows that plan, build, review and test code end to end",
+    "The Workflow Engine: AI agents that plan, build, review, test and ship code",
     "Open-source Claude Code plugins and MCP servers",
   ],
-  last30Days: { pullRequestsMerged: 1437 }, // 21 Nov – 21 Dec 2026
 };
 ```
 
@@ -64,7 +63,7 @@ const matheusStack = {
 
 ### 🏆 Project Highlights
 
-- 🤖 Running AI agent workflows that shipped **1,400+ merged PRs** in the last 30 days
+- ⚙️ Building the **Workflow Engine** at Gnarlysoft: file-based orchestration that runs Claude Code, Codex and Gemini CLI agents through YAML workflows, with reviews, human checkpoints and QA ([setup skills](https://github.com/gnarlysoft-ai/skills))
 - 🧩 Publishing open-source **Claude Code** plugins and **MCP** servers
 - 🏥 Architecting and developing a HIPAA-compliant healthtech platform (2023–Present)
 - 🚀 Led front-end development at **Pingback.com**, a content monetization platform
@@ -84,7 +83,7 @@ const matheusStack = {
 - 2022–2024: Senior Engineer @ FullStack Labs
 - 2025–Now: Technical Lead @ Gnarlysoft
     - Healthtech SaaS (HIPAA)
-    - AI agent workflows
+    - Workflow Engine (AI agent orchestration)
 ```
 
 ---
