@@ -1,12 +1,16 @@
 <h1 align="center">Hey, I'm Matheus 👋</h1>
 
 <p align="center">
-  Senior Software Engineer · Tech Lead · Full-Stack Architect<br>
-  <strong>React</strong> · <strong>NestJS</strong> · <strong>TypeScript</strong> · <strong>PostgreSQL</strong> · <strong>Stripe</strong> · <strong>AWS Cognito</strong> · <strong>OpenAI</strong>
+  Technical Lead · Full-Stack Architect · AI Agent Tooling<br>
+  <strong>TypeScript</strong> · <strong>React</strong> · <strong>NestJS</strong> · <strong>PostgreSQL</strong> · <strong>AWS</strong> · <strong>Claude Code</strong> · <strong>MCP</strong>
 </p>
 
 <p align="center">
-  🇧🇷 Based in Brazil | 🧠 7+ Years Experience | 🏥 Building HIPAA-Compliant Healthtech Apps
+  🇧🇷 Based in Brazil | 🧠 8+ Years Experience | 🏥 HIPAA-Compliant Healthtech | 🤖 AI Agent Workflows
+</p>
+
+<p align="center">
+  <img alt="Pull requests merged in the last 30 days" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgist.githubusercontent.com%2Fmatheusslg%2Ffb11f6f48dc45693e8804011fb6650e8%2Fraw%2Fprs.json&query=%24.count&label=PRs%20merged%20(last%2030%20days)&color=2ea44f&style=for-the-badge&cacheSeconds=3600">
 </p>
 
 ---
@@ -14,29 +18,30 @@
 ### 👷‍♂️ What I'm Building
 
 ```ts
-const currentProject = {
-  name: "SXRX",
-  description: "Post-operative recovery SaaS for surgeons and patients",
-  techStack: [
-    "Next.js", 
-    "NestJS", 
-    "PostgreSQL", 
-    "MikroORM", 
-    "Capacitor", 
-    "Stripe", 
-    "Firebase", 
-    "AWS Cognito"
+const now = {
+  role: "Technical Lead @ Gnarlysoft",
+  building: [
+    "A HIPAA-compliant post-op recovery platform for surgeons and patients",
+    "The Workflow Engine: AI agents that plan, build, review, test and ship code",
+    "Open-source Claude Code plugins and MCP servers",
   ],
-  features: [
-    "HIPAA compliance",
-    "Semantic AI search",
-    "Subscription schedules",
-    "Mobile-web hybrid",
-    "Role-based access",
-    "Push notifications"
-  ]
 };
 ```
+
+---
+
+### 🤖 AI Agent Tooling (open source)
+
+| Project | What it does |
+|---|---|
+| [finesse](https://github.com/matheusslg/finesse) | UI/UX craft skills for Claude Code: micro-interactions, animation principles, UX laws, app navigation |
+| [wf-system](https://github.com/matheusslg/wf-system) | Workflow management for Claude Code: session tracking, context monitoring, Jira/GitHub integration |
+| [claude-bus](https://github.com/matheusslg/claude-bus) | MCP message bus so Claude Code sessions can coordinate, with an SQLite audit log |
+| [brAIn](https://github.com/matheusslg/brAIn) | Persistent memory for AI coding sessions: patterns, decisions and context |
+| [steam-mcp](https://github.com/matheusslg/steam-mcp) | MCP server for the Steam Web API |
+| [google-ads-mcp](https://github.com/matheusslg/google-ads-mcp) | Google Ads API for AI agents, with safety rails on changes |
+| [google-search-console-mcp](https://github.com/matheusslg/google-search-console-mcp) | Google Search Console MCP server |
+| [mcp-audio-rag](https://github.com/matheusslg/mcp-audio-rag) | Semantic search over audio transcriptions |
 
 ---
 
@@ -44,12 +49,13 @@ const currentProject = {
 
 ```ts
 const matheusStack = {
-  frontend: ["React", "Redux", "Storybook", "Emotion", "Cypress", "JEST"],
-  backend: ["NestJS", "Node.js", "Express", "Prisma", "TypeORM"],
+  frontend: ["React", "Next.js", "Redux", "Storybook", "Emotion", "Cypress", "Jest"],
+  backend: ["NestJS", "Node.js", "Express", "Prisma", "TypeORM", "MikroORM"],
   databases: ["PostgreSQL", "MongoDB", "MySQL"],
-  devops: ["Docker", "GitHub Actions", "AWS", "Firebase"],
+  devops: ["Docker", "GitHub Actions", "AWS", "Terraform", "Firebase"],
+  ai: ["Claude Code", "MCP", "Anthropic API", "OpenAI"],
   languages: ["TypeScript", "JavaScript", "SQL", "Python"],
-  integrations: ["Stripe", "OpenAI", "Puppeteer", "Commitizen"]
+  integrations: ["Stripe", "Puppeteer", "Commitizen"]
 };
 ```
 
@@ -57,14 +63,14 @@ const matheusStack = {
 
 ### 🏆 Project Highlights
 
-- 🧠 Architecting and developing **SXRX**, a HIPAA-compliant healthtech platform (2023–Present)
+- ⚙️ Building the **Workflow Engine** at Gnarlysoft: file-based orchestration that runs Claude Code, Codex and Gemini CLI agents through YAML workflows, with reviews, human checkpoints and QA ([setup skills](https://github.com/gnarlysoft-ai/skills))
+- 🧩 Publishing open-source **Claude Code** plugins and **MCP** servers
+- 🏥 Architecting and developing a HIPAA-compliant healthtech platform (2023–Present)
 - 🚀 Led front-end development at **Pingback.com**, a content monetization platform
 - 🏡 Created full real estate management platform for **Cavallini Imóveis**
 - 🔌 Integrated **OpenAI** for customer assistant agents using NestJS
 - 💳 Developed advanced **Stripe** billing flows: webhooks, subscription phases, etc.
-- 📸 Created automated screenshot tools with **Puppeteer**
-- 📦 Built component libraries with **Storybook**, **JEST**, **Rollup**, and **Lerna**
-- 🧪 E2E testing culture with **Cypress**, **GitHub Actions**, and **Commitizen**
+- 📦 Built component libraries with **Storybook**, **Jest**, **Rollup**, and **Lerna**
 
 ---
 
@@ -76,7 +82,8 @@ const matheusStack = {
 - 2020–2022: Head of Front-End @ Pingback.com
 - 2022–2024: Senior Engineer @ FullStack Labs
 - 2025–Now: Technical Lead @ Gnarlysoft
-    - Project: SXRX (Healthtech SaaS)
+    - Healthtech SaaS (HIPAA)
+    - Workflow Engine (AI agent orchestration)
 ```
 
 ---
