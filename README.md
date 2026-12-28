@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Matheus 👋</h1>
 
 <p align="center">
-  Technical Lead · Full-Stack Architect · AI Agent Tooling<br>
+  Technical Lead · Full-Stack Architect · AI Agent Tooling · Game Building with AI<br>
   <strong>TypeScript</strong> · <strong>React</strong> · <strong>NestJS</strong> · <strong>PostgreSQL</strong> · <strong>AWS</strong> · <strong>Claude Code</strong> · <strong>MCP</strong>
 </p>
 
@@ -25,6 +25,7 @@ const now = {
   building: [
     "A HIPAA-compliant post-op recovery platform for surgeons and patients",
     "The Workflow Engine: AI agents that plan, build, review, test and ship code",
+    "Vibe Game Skills: open-source skills for building better games with AI agents",
     "Open-source Claude Code plugins and MCP servers",
   ],
 };
@@ -36,6 +37,7 @@ const now = {
 
 | Project | What it does |
 |---|---|
+| [vibe-game-skills](https://github.com/matheusslg/vibe-game-skills) | Skills for building better games with an AI agent, for any engine: targets you can measure, checks that can fail, and lessons from real projects |
 | [finesse](https://github.com/matheusslg/finesse) | UI/UX craft skills for Claude Code: micro-interactions, animation principles, UX laws, app navigation |
 | [wf-system](https://github.com/matheusslg/wf-system) | Workflow management for Claude Code: session tracking, context monitoring, Jira/GitHub integration |
 | [claude-bus](https://github.com/matheusslg/claude-bus) | MCP message bus so Claude Code sessions can coordinate, with an SQLite audit log |
@@ -66,6 +68,7 @@ const matheusStack = {
 ### 🏆 Project Highlights
 
 - ⚙️ Building the **Workflow Engine** at Gnarlysoft: file-based orchestration that runs Claude Code, Codex and Gemini CLI agents through YAML workflows, with reviews, human checkpoints and QA ([setup skills](https://github.com/gnarlysoft-ai/skills))
+- 🎮 Sharing what I learn from building games with AI agents as an open-source library: [**Vibe Game Skills**](https://github.com/matheusslg/vibe-game-skills)
 - 🧩 Publishing open-source **Claude Code** plugins and **MCP** servers
 - 🏥 Architecting and developing a HIPAA-compliant healthtech platform (2023–Present)
 - 🚀 Led front-end development at **Pingback.com**, a content monetization platform
